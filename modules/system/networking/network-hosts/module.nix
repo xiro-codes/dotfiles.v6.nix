@@ -76,9 +76,22 @@ in
         "ruby.home"
       ];
       "${hostDefs.sapphire.ip}" = [
-        "sapphire"
-        "sapphire.local"
         "sapphire.home"
+	"wallpapers.sapphire.home"
+	"audiobooks.sapphire.home"
+	"ch7.sapphire.home"
+	"tv.sapphire.home"
+	"metrics.sapphire.home"
+	"icons.sapphire.home"
+	"yt.sapphire.home"
+	"games.sapphire.home"
+	"vm.sapphire.home"
+	"stats.sapphire.home"
+	"jupyter.sapphire.home"
+	"git.sapphire.home"
+	"dl.sapphire.home"
+	"comics.sapphire.home"
+	"dashboard.sapphire.home"
       ];
       "${hostDefs.slate.ip}" = [
         "slate"
