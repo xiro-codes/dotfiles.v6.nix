@@ -4,11 +4,21 @@
   imports = [
     self.nixosModules."admin/backup-manager"
     self.nixosModules."networking/network-mounts"
+    self.nixosModules."desktop/dotfiles-sync"
     #self.nixosModules."infra/recovery-builder"
   ];
   local = {
     #recovery-builder.enable = true;
-    #dotfiles-sync.maintenance.autoUpgrade = true;
+    dotfiles-sync = {
+      sync.enable = true;
+      maintenance = {
+        enable = true;
+        autoUpgrade = true;
+      };
+      repo = {
+        enable = true;
+      };
+    };
 
     backup-manager = {
       enable = true;
