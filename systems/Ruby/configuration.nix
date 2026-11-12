@@ -18,7 +18,12 @@
     ../profiles/workstation
     ../profiles/client.nix
   ];
-  local.security.enable = false;
+  local.security.enable = true;
+  local.secrets.keys = [
+    "ssh_pub_ruby/master"
+    "ssh_pub_slate/master"
+    "ssh_pub_sapphire/master"
+  ];
   local.userManager.extraGroups = [
     "input"
     "uinput"
