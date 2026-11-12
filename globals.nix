@@ -19,6 +19,8 @@
         inputs.disko.nixosModules.disko
         inputs.silentsddm.nixosModules.default
         inputs.sops-nix.nixosModules.sops
+        inputs.determinate.nixosModules.default
+        inputs.nix-topology.nixosModules.default
       ];
     }
   ];

@@ -12,6 +12,7 @@ in
     ../profiles/workstation
   ];
   home.packages = with pkgs; [
+    antigravity-fhs
     (symlinkJoin {
       name = "xivlauncher-wrapped";
       paths = [ xivlauncher ];

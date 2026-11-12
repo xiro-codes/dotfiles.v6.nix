@@ -11,7 +11,7 @@ let
     mkOption
     types
     ;
-  
+
   # When running under NixOS integration, default to osConfig if available, otherwise fallback to true.
   defaultEnable = if osConfig != null then osConfig.local.assets.enableExternal else true;
   # We should use osConfig.local.network-hosts.primary if available, but Home Manager might not have it natively
@@ -51,7 +51,7 @@ in
   config = {
     local.assets.wallpapers.main =
       if cfg.enableExternal then
-        "${pkgs.wallpapers}/Muse_Dash_-_All_Illustrations/interlude_46.png"
+        "${pkgs.wallpapers}/Muse_Dash_-_All_Illustrations/06022025114952_interlude_105.png"
       else
         pkgs.nixos-artwork.wallpapers.nineish-dark-gray.src;
 
@@ -68,7 +68,7 @@ in
         pkgs.nixos-artwork.wallpapers.nineish-dark-gray.src;
 
     home.file.".wallpaper".source = config.local.assets.wallpapers.main;
-    
+
     home.file.".assets/wallpapers".source = pkgs.wallpapers;
     home.file.".assets/icons".source = pkgs.icons;
   };

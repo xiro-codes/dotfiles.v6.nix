@@ -18,7 +18,7 @@ in
       enable = true;
       extraConfig = ''
         window_padding_width 5
-
+        remember_window_size no
         # Neovim-like splits and pane navigation
         enabled_layouts splits
 

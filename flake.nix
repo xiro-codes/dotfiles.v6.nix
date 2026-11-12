@@ -4,6 +4,9 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
     flake-parts.url = "github:hercules-ci/flake-parts";
+    nix-topology.url = "github:oddlama/nix-topology";
+    determinate.url = "https://flakehub.com/f/DeterminateSystems/determinate/*";
+    flake-schemas.url = "https://flakehub.com/f/DeterminateSystems/flake-schemas/*";
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -55,6 +58,8 @@
     flake-parts.lib.mkFlake { inherit inputs; } {
       systems = [ "x86_64-linux" ];
       imports = [
+        inputs.nix-topology.flakeModule
+        (import ./schemas.nix self.outPath)
         (import ./discovery (
           import ./globals.nix {
             inherit inputs;
@@ -70,6 +75,9 @@
         }:
         {
           formatter = pkgs.nixfmt-tree;
+          topology.modules = [
+            ./topology.nix
+          ];
         };
     };
 }

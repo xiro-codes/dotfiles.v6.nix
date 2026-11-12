@@ -18,7 +18,7 @@
     ../profiles/workstation
     ../profiles/client.nix
   ];
-
+  local.security.enable = false;
   local.userManager.extraGroups = [
     "input"
     "uinput"
