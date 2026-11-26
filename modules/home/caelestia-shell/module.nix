@@ -62,7 +62,7 @@ in
         background = {
           enabled = false;
           visualiser = {
-            enabled = false;
+            enabled = true;
             autoHide = false;
           };
         };
