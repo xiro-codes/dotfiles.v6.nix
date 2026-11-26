@@ -552,6 +552,40 @@
         "type": "github"
       }
     },
+    "neoforge": {
+      "inputs": {
+        "neoforge": "neoforge_2",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795648210,
+        "narHash": "sha256-SlGs+NEMJW5g4qpTU0jwbv0ewUy9W+8InJ98JRzV/ZI=",
+        "owner": "xiro-codes",
+        "repo": "neoforge.nix",
+        "rev": "97e750a709a69dc735c2336c609f57ec7a6a3af7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "xiro-codes",
+        "repo": "neoforge.nix",
+        "type": "github"
+      }
+    },
+    "neoforge_2": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795645926,
+        "narHash": "sha256-OrPZsIC7vFg7WPcCEqLn+Rjwqm4TOLSQLZxZkGIWueM=",
+        "type": "tarball",
+        "url": "https://github.com/xiro-codes/NeoForge/releases/download/v1.0.67-plus/NeoForge-linux-x64.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://github.com/xiro-codes/NeoForge/releases/download/v1.0.67-plus/NeoForge-linux-x64.tar.gz"
+      }
+    },
     "nix": {
       "inputs": {
         "bdwgc": "bdwgc",
@@ -668,6 +702,22 @@
         "owner": "NixOS",
         "repo": "nixpkgs",
         "rev": "215d4d0fd80ca5163643b03a33fde804a29cc1e2",
+        "type": "github"
+      }
+    },
+    "nixpkgs-unstable": {
+      "locked": {
+        "lastModified": 1794386569,
+        "narHash": "sha256-x9sADJvoVG0L6RejZB+/BB4YiGZFBZrfTlhF4uBq1tQ=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d4f25a3e562008648d45bcf2d70bcc7422cad84e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
         "type": "github"
       }
     },
@@ -827,12 +877,15 @@
         "flake-schemas": "flake-schemas",
         "fuchsia-nix": "fuchsia-nix",
         "home-manager": "home-manager",
+        "neoforge": "neoforge",
         "nix-topology": "nix-topology",
         "nixpkgs": "nixpkgs_6",
+        "nixpkgs-unstable": "nixpkgs-unstable",
         "nixvim": "nixvim",
         "silentsddm": "silentsddm",
         "sops-nix": "sops-nix",
         "stylix": "stylix",
+        "xi-forever-offline": "xi-forever-offline",
         "zen-browser": "zen-browser"
       }
     },
@@ -1056,6 +1109,43 @@
       "original": {
         "owner": "numtide",
         "repo": "flake-utils",
+        "type": "github"
+      }
+    },
+    "xi-forever-offline": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "xi-forever-offline": "xi-forever-offline_2"
+      },
+      "locked": {
+        "lastModified": 1795555029,
+        "narHash": "sha256-M1WXC5vx5Nk5ZHkiSqhMBdZLXsCCWbmLR4cDw0qmjFg=",
+        "owner": "xiro-codes",
+        "repo": "xi-forever-offline.nix",
+        "rev": "f236f1f72888b7af0938cd6b6afe031b1a420b19",
+        "type": "github"
+      },
+      "original": {
+        "owner": "xiro-codes",
+        "repo": "xi-forever-offline.nix",
+        "type": "github"
+      }
+    },
+    "xi-forever-offline_2": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795515891,
+        "narHash": "sha256-HzXYLQzzYc1+3IdVF+OfTdvQ0+nZZ5MmYGhSpoMa4kQ=",
+        "owner": "Hurami89",
+        "repo": "xi-forever-offline",
+        "rev": "f2510007f9fb0dc4cb19a4ac69734c16c66e24e9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Hurami89",
+        "repo": "xi-forever-offline",
         "type": "github"
       }
     },

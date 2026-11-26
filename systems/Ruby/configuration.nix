@@ -28,6 +28,10 @@
     "input"
     "uinput"
   ];
+  programs.xi-forever-offline = {
+    enable = true;
+    dataDir = "$HOME/.xicore/XI Forever Offline/";
+  };
 
   networking.networkmanager.enable = true;
 

@@ -21,17 +21,20 @@
         inputs.sops-nix.nixosModules.sops
         inputs.determinate.nixosModules.default
         inputs.nix-topology.nixosModules.default
+        inputs.xi-forever-offline.nixosModules.default
       ];
     }
   ];
   globalHomeModules = [
     {
-      imports = [
-        inputs.nixvim.homeModules.nixvim
-        inputs.stylix.homeModules.stylix
-        inputs.caelestia-shell.homeManagerModules.default
-        inputs.fuchsia-nix.homeModules.default
-        inputs.zen-browser.homeModules.beta
+      imports = with inputs; [
+        nixvim.homeModules.nixvim
+        stylix.homeModules.stylix
+        caelestia-shell.homeManagerModules.default
+        fuchsia-nix.homeModules.default
+        zen-browser.homeModules.beta
+        sops-nix.homeModules.sops
+        neoforge.homeModules.default
       ];
     }
   ];
