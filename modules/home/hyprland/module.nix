@@ -102,7 +102,7 @@ in
         };
         exec-once = [
           "wl-paste --type text --watch cliphist store"
-          "${getExe' caelestia-live "caelestia-live"}"
+          # "${getExe' caelestia-live "caelestia-live"}"
         ]
         ++ variables.autostart
         ++ optionals config.local.caelestia-shell.enable [
