@@ -32,7 +32,7 @@
     enable = true;
     dataDir = "$HOME/.xicore/XI Forever Offline/";
   };
-
+  programs.tack.enable = true;
   networking.networkmanager.enable = true;
 
   environment.systemPackages = with pkgs; [
