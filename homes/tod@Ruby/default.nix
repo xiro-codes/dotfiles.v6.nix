@@ -20,6 +20,7 @@ in
     unstable.antigravity-fhs
     unstable.crush
     unstable.yubioath-flutter
+    unstable.google-chrome
     (symlinkJoin {
       name = "xivlauncher-wrapped";
       paths = [ xivlauncher ];
