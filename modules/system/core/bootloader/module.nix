@@ -101,6 +101,5 @@ in
       "splash"
     ];
     boot.consoleLogLevel = mkIf cfg.enablePlymouth 0;
-    boot.initrd.verbose = mkIf cfg.enablePlymouth false;
   };
 }

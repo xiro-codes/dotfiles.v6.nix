@@ -16,7 +16,7 @@ let
       WIN_H=240
       MARGIN=20
       
-      case $POS in
+      case "$POS" in
         tl)
           X=$MARGIN
           Y=$MARGIN
@@ -33,9 +33,12 @@ let
           X=$((MON_W - WIN_W - MARGIN))
           Y=$((MON_H - WIN_H - MARGIN))
           ;;
+        *)
+          exit 1
+          ;;
       esac
-      
-      hyprctl dispatch movewindowpixel exact "$X" "$Y",class:^\(webcam\)$
+
+      hyprctl dispatch "hl.dsp.window.move({ x = $X, y = $Y, relative = false, window = 'class:^(webcam)$' })"
     '';
   };
 

@@ -20,7 +20,7 @@ in
     unstable.antigravity-fhs
     unstable.crush
     unstable.yubioath-flutter
-    unstable.google-chrome
+    unstable.telegram-desktop
     (symlinkJoin {
       name = "xivlauncher-wrapped";
       paths = [ xivlauncher ];
